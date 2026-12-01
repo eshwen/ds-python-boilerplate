@@ -41,6 +41,6 @@ repos:
       - id: uv-sync
 
   - repo: https://github.com/tsvikas/sync-with-uv
-    rev: v0.6.0
+    rev: v0.7.0
     hooks:
       - id: sync-with-uv
