@@ -13,32 +13,8 @@ authors = [
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    # Terminal colours
-    "colorama",
-    # Data processing
-    "pandas[excel]>=3.0.0,<4",
-    "polars>2.0.0,<3",
-    # Machine learning
-    #"tensorflow-macos",
-    "scikit-learn",
-    # Data validation
-    "pydantic>=2.14.3,<3",
-    "pydantic-settings>=2.14.2,<3",
-    "pandera>=0.32.1,<1",
-    # SQL databases
-    "sqlalchemy>=2.0.52,<3",
-    # APIs
-    "fastapi>=0.141.1,<1",
-    "uvicorn",
-    "requests>=2.34.2,<3",
-    # Stats
-    "statsmodels",
-    # Visualisation
-    "matplotlib",
-    "seaborn",
-    "plotly",
-    # Configs
-    "pyyaml",
+    "numpy",
+    "pandas>=3.0.0,<4",
 ]
 
 
@@ -47,7 +23,6 @@ dev = [
     { include-group = "lint" },
     { include-group = "type" },
     { include-group = "test" },
-    { include-group = "jupyter" },
 ]
 lint = [
     "pre-commit>=4.7.0,<5",
@@ -59,14 +34,7 @@ type = [
 ]
 test = [
     "pytest>=9.2.0,<10",
-    "pytest-asyncio",
-    "pytest-mock",
     "pytest-cov",
-]
-jupyter = [
-    "jupyter",
-    "jupyterlab",
-    "voila",
 ]
 docs = [
     "zensical>=0.1.4,<0.2",
@@ -202,7 +170,6 @@ addopts = [
 testpaths = [
     "tests",
 ]
-asyncio_mode = "auto"
 
 
 [tool.coverage.run]

@@ -14,8 +14,6 @@
 [![Pre-commit badge]](https://pre-commit.com/)
 
 [![Pandas badge]](https://pandas.pydata.org/docs/index.html)
-[![Polars badge]](https://pola.rs)
-[![Pydantic v2]](https://pydantic.dev)
 
 Boilerplate for data science projects in Python. Check out the docs by clicking the badge above.
 
@@ -26,8 +24,8 @@ Boilerplate for data science projects in Python. Check out the docs by clicking 
     - `pyproject.toml`: `[project].name` and `[tool.coverage.run].source`
     - `zensical.toml`: the `api-autonav` plugin's `modules`
     - `.github/workflows/test.yml`: `pkg-name`
-2. Prune the runtime `dependencies` in `pyproject.toml`. They're a starter set covering common data science tasks, so
-   remove what you don't need with `uv remove <package>`.
+2. Add the dependencies you need with `uv add <package>`. The Useful Packages page of the docs suggests some common
+   ones for data science.
 3. Set up the repository for the CI pipelines (see the Pipelines page of the docs).
 
 [Documentation badge]: https://img.shields.io/badge/Documentation-%20GitHub-brightgreen?logo=refinedgithub
@@ -51,7 +49,3 @@ Boilerplate for data science projects in Python. Check out the docs by clicking 
 [Built with Zensical]: https://img.shields.io/badge/Zensical-FFA656?logo=zensical&logoColor=black
 
 [Pandas badge]: https://img.shields.io/badge/pandas-%23150458.svg?logo=pandas&logoColor=white&labelColor=grey
-
-[Pydantic v2]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pydantic/pydantic/main/docs/badge/v2.json
-
-[Polars badge]: https://img.shields.io/badge/polars-0075FF?logo=polars&logoColor=white&labelColor=grey
