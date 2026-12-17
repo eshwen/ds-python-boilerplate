@@ -16,6 +16,7 @@ nav = [
     { "Getting Started" = [
         { "Installation" = "getting-started/getting-started.md" },
         { "uv" = "getting-started/uv.md" },
+        { "Useful Packages" = "getting-started/packages.md" },
     ] },
     { "Tooling" = [
         { "Quality" = "tooling/quality.md" },
