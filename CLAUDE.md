@@ -32,7 +32,7 @@ Lint, format, type, and test checks are enforced by Claude Code hooks (`.claude/
 
 ## Conventions enforced by tooling
 
-- **Docstrings**: Google style, checked by ruff's `D` rules (required on public functions/modules in `src/`; relaxed in `tests/` and `__init__.py`). Docstrings feed the generated API reference, so cross-references like `[pandas.DataFrame][]` resolve via the mkdocstrings inventories in `zensical.toml` — keep them valid or `zensical build --strict` fails.
+- **Docstrings**: Google style, checked by ruff's `D` rules (required on public functions/modules in `src/`; relaxed in `tests/` and `__init__.py`). Docstrings feed the generated API reference, so cross-references like `[polars.LazyFrame.filter][]` resolve via the mkdocstrings inventories in `zensical.toml` — keep them valid or `zensical build --strict` fails. Polars' inventory only has methods, not classes, so `[polars.DataFrame][]` won't resolve.
 - **Typing**: pyrefly runs in `strict` preset on `src/` only (tests excluded); unannotated return types are errors. Missing stubs go in the `type` dependency group.
 - **Tests**: files must be named `test_*.py` (pre-commit `name-tests-test --pytest-test-first`). Coverage uses branch coverage with `fail_under = 90`.
 - Line length is 120. Ruff also enforces pandas-vet (`PD`), pathlib (`PTH`), pylint (`PL`) and pyupgrade (`UP`) rules.
