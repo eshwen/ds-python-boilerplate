@@ -52,7 +52,8 @@ of [zensical.toml].
     - Uses the Python handler, showing each object's source and type, with docstring sections as tables. Private
       members and magic methods are hidden
     - Loads object inventories for Python, NumPy, pandas, SQLAlchemy and Polars, so docstrings can link to external
-      objects, e.g., `[pandas.DataFrame][]`
+      objects, e.g., `[polars.LazyFrame.filter][]`. Polars' inventory only lists methods, not classes, so
+      `[polars.DataFrame][]` won't resolve
     - Publishes this project's own `objects.inv`, so other projects' docs can link to it
 - [mkdocs-autorefs]: resolves cross-references between pages and to API objects (installed as a dependency of
   mkdocstrings)

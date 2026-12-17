@@ -13,7 +13,7 @@
 [![Built with Zensical]](https://zensical.org/)
 [![Pre-commit badge]](https://pre-commit.com/)
 
-[![Pandas badge]](https://pandas.pydata.org/docs/index.html)
+[![Polars badge]](https://pola.rs)
 
 Boilerplate for data science projects in Python. Check out the docs by clicking the badge above.
 
@@ -48,4 +48,4 @@ Boilerplate for data science projects in Python. Check out the docs by clicking 
 
 [Built with Zensical]: https://img.shields.io/badge/Zensical-FFA656?logo=zensical&logoColor=black
 
-[Pandas badge]: https://img.shields.io/badge/pandas-%23150458.svg?logo=pandas&logoColor=white&labelColor=grey
+[Polars badge]: https://img.shields.io/badge/polars-0075FF?logo=polars&logoColor=white&labelColor=grey

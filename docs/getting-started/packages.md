@@ -12,8 +12,8 @@ packages that are often useful in data science projects. Add them as you need th
 
 | Category        | Package                       | Use                                                                      |
 |-----------------|-------------------------------|--------------------------------------------------------------------------|
-| Data processing | [polars]                      | Fast DataFrames with a lazy, expression-based API                        |
-|                 | `pandas[excel]`               | The `excel` extra adds the engines for reading and writing Excel files   |
+| Data processing | [pandas]                      | DataFrames, if you need its ecosystem. Add `pandas-stubs` to `type` too  |
+|                 | [numpy]                       | Arrays and numerical computing                                           |
 | Validation      | [pydantic]                    | Data validation and parsing with type hints                              |
 |                 | [pydantic-settings]           | Load settings from environment variables and `.env` files                |
 |                 | [pandera]                     | Schema validation for pandas and polars DataFrames                       |
@@ -61,7 +61,9 @@ dev = [
 ]
 ```
 
-[polars]: https://pola.rs
+[pandas]: https://pandas.pydata.org
+
+[numpy]: https://numpy.org
 
 [pydantic]: https://docs.pydantic.dev
 
