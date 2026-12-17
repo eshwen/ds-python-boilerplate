@@ -11,7 +11,7 @@ A boilerplate/template for Python data science projects. The actual code (`src/m
 Managed with `uv` (version pinned via `[tool.uv] required-version`). Python 3.11–3.15 is supported; 3.11 is the baseline (`requires-python`, ruff `target-version`, pyrefly `python-version`).
 
 ```shell
-uv sync                  # main deps + dev group (lint, type, test, jupyter)
+uv sync                  # main deps + dev group (lint, type, test)
 uv sync --all-groups     # also installs the docs group (needed for zensical)
 
 uv run pytest                                                   # all tests, with coverage (fails under 90%)
@@ -34,7 +34,7 @@ Lint, format, type, and test checks are enforced by Claude Code hooks (`.claude/
 
 - **Docstrings**: Google style, checked by ruff's `D` rules (required on public functions/modules in `src/`; relaxed in `tests/` and `__init__.py`). Docstrings feed the generated API reference, so cross-references like `[pandas.DataFrame][]` resolve via the mkdocstrings inventories in `zensical.toml` — keep them valid or `zensical build --strict` fails.
 - **Typing**: pyrefly runs in `strict` preset on `src/` only (tests excluded); unannotated return types are errors. Missing stubs go in the `type` dependency group.
-- **Tests**: files must be named `test_*.py` (pre-commit `name-tests-test --pytest-test-first`). `asyncio_mode = "auto"`, so async tests need no decorator. Coverage uses branch coverage with `fail_under = 90`.
+- **Tests**: files must be named `test_*.py` (pre-commit `name-tests-test --pytest-test-first`). Coverage uses branch coverage with `fail_under = 90`.
 - Line length is 120. Ruff also enforces pandas-vet (`PD`), pathlib (`PTH`), pylint (`PL`) and pyupgrade (`UP`) rules.
 - pre-commit also runs `auto-walrus`, which rewrites assignments into walrus expressions.
 

@@ -56,7 +56,7 @@ uv will then use that version whenever it creates or syncs the virtualenv.
     ```
 
     This will create a `.venv` directory and install the main dependencies plus the `dev` group (lint, type checking,
-    testing, and Jupyter).
+    and testing).
 
     To install everything - including the docs group - run
 
