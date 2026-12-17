@@ -39,6 +39,11 @@ name, title and changed files (see [release-drafter-config.yml]), and the labels
 
 Publishing the draft triggers [api-docs.yml], which deploys the docs with mike as `<major>.<minor>`, aliased to `latest`.
 
+The package version comes from the git tags, set by [uv-dynamic-versioning] at build time, so there's no version number
+to bump in [pyproject.toml]. A build from a release tag like `v1.2.0` gets version `1.2.0`; a build from later commits
+gets a development version like `1.2.0.post3.dev0+abc1234`. Until the first release, the version is `0.0.0` plus a
+development suffix.
+
 ## Setup for a new repository
 
 - Add a `CODECOV_TOKEN` repository secret for the coverage upload in [test.yml]
@@ -49,6 +54,8 @@ Publishing the draft triggers [api-docs.yml], which deploys the docs with mike a
     - Flesh out dependabot more (package sets, etc.)
 
 [eshwen/adrenaline]: https://github.com/eshwen/adrenaline
+
+[uv-dynamic-versioning]: https://github.com/ninoseki/uv-dynamic-versioning
 
 [Release Drafter]: https://github.com/release-drafter/release-drafter
 
@@ -67,3 +74,5 @@ Publishing the draft triggers [api-docs.yml], which deploys the docs with mike a
 [release-drafter-draft.yml]: https://github.com/eshwen/ds-python-boilerplate/blob/main/.github/workflows/release-drafter-draft.yml
 
 [release-drafter-config.yml]: https://github.com/eshwen/ds-python-boilerplate/blob/main/.github/release-drafter-config.yml
+
+[pyproject.toml]: https://github.com/eshwen/ds-python-boilerplate/blob/main/pyproject.toml
