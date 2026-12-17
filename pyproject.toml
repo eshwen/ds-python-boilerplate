@@ -1,17 +1,17 @@
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14"]
-build-backend = "uv_build"
+requires = ["hatchling>=1.33.0,<2", "uv-dynamic-versioning>=0.14.1,<1"]
+build-backend = "hatchling.build"
 
 
 [project]
 name = "my_project"
-version = "0.10.2"
 description = "Boilerplate for data science projects in Python"
 authors = [
     { name = "Eshwen Bhal, PhD", email = "milanman.eshb@gmail.com" },
 ]
 readme = "README.md"
 requires-python = ">=3.11"
+dynamic = ["version"]  # Set by uv-dynamic-versioning from git tags
 dependencies = [
     "polars>=2.2.0,<3",
 ]
@@ -44,6 +44,20 @@ docs = [
 
 [tool.uv]
 required-version = ">=0.12.0,<0.14"
+# Rebuild the editable install when a new tag changes the dynamic version
+cache-keys = [{ file = "pyproject.toml" }, { git = { commit = true, tags = true } }]
+
+
+[tool.hatch.version]
+source = "uv-dynamic-versioning"
+
+
+[tool.hatch.build.targets.sdist]
+include = ["/src"]
+
+
+[tool.uv-dynamic-versioning]
+vcs = "git"
 
 
 [tool.pyrefly]
